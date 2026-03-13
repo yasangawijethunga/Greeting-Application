@@ -1,0 +1,22 @@
+{
+  "name": "greeting-app",
+  "version": "1.0.0",
+  "description": "A greeting application that takes user name via POST and displays it via GET",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "greeting",
+    "express",
+    "POST",
+    "GET"
+  ],
+  "author": "",
+  "license": "ISC"
+}
